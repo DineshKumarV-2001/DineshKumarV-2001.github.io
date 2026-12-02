@@ -24,7 +24,8 @@ export const skillCategories = [
   "GCP",
   "Big Data",
   "Data Engineering",
-  "Tools"
+  "Tools",
+  "Methodology"
 ];
 
 export const skills = [
@@ -74,5 +75,5 @@ export const skills = [
   { name: "Docker", category: "Tools", icon: Container, color: "#2496ED" },
   { name: "Git", category: "Tools", icon: GitBranch, color: "#F05032" },
   { name: "GitHub", category: "Tools", icon: Code2, color: "#AABBD0" },
-  { name: "Agile", category: "Tools", icon: Workflow, color: "#A78BFA" }
+  { name: "Agile", category: "Methodology", icon: Workflow, color: "#A78BFA" }
 ];
