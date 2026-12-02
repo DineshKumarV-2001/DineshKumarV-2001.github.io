@@ -27,7 +27,6 @@ export default function Navbar({ darkMode, setDarkMode }) {
       <div className="nav-inner container">
         <a href="#home" className="brand">
           <span className="brand-mark">DK</span>
-          <span>DINESH<span className="brand-accent">Kumar</span></span>
         </a>
 
         <nav className={menuOpen ? "nav-links open" : "nav-links"}>
