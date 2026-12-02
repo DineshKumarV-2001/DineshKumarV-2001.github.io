@@ -115,7 +115,7 @@ export const projects = [
       "Orchestrated ELT pipeline"
     ],
 
-    github: "https://github.com/DineshKumarV-2001",
+    github: "https://github.com/DineshKumarV-2001/retail-analytics-elt-pipeline",
 
     type: "Modern Data Stack"
   }

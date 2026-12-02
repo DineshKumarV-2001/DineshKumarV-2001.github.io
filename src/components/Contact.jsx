@@ -111,8 +111,10 @@ export default function Contact() {
             <p>View my professional resume.</p>
           </div>
 
-          <a href="/resume.pdf" download className="btn btn-outline">
-            <Download size={16} />
+          <a
+            href="/documents/Dinesh_Kumar_Data_Engineer_Resume.pdf"
+            download="Dinesh_Kumar_Data_Engineer_Resume.pdf"
+          >
             Download Resume
           </a>
         </div>
