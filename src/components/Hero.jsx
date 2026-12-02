@@ -8,7 +8,9 @@ import {
   Database,
   Cloud,
   Code2,
-  Terminal
+  Terminal,
+  FileText,
+  Download
 } from "lucide-react";
 
 const technologies = [
@@ -17,6 +19,8 @@ const technologies = [
   { name: "AWS", icon: Cloud },
   { name: "PySpark", icon: Terminal }
 ];
+
+const resumeUrl = "/documents/Dinesh_Kumar_Data_Engineer_Resume.pdf";
 
 export default function Hero() {
   return (
@@ -73,6 +77,27 @@ export default function Hero() {
 
             <a href="#contact" className="btn btn-outline">
               Contact Me
+            </a>
+          </div>
+
+          <div className="hero-buttons">
+            <a
+              href={resumeUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="btn btn-outline"
+            >
+              <FileText size={17} />
+              View Resume
+            </a>
+
+            <a
+              href={resumeUrl}
+              download="Dinesh_Kumar_Data_Engineer_Resume.pdf"
+              className="btn btn-primary"
+            >
+              <Download size={17} />
+              Download Resume
             </a>
           </div>
 

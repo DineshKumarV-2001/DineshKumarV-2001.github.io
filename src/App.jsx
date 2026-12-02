@@ -8,6 +8,7 @@ import Projects from "./components/Projects";
 import Architecture from "./components/Architecture";
 import Experience from "./components/Experience";
 import Contact from "./components/Contact";
+import Certifications from "./components/Certifications";
 
 export default function App() {
   const [darkMode, setDarkMode] = useState(true);
@@ -26,6 +27,7 @@ export default function App() {
         <Projects />
         <Architecture />
         <Experience />
+        <Certifications />
         <Contact />
       </main>
 

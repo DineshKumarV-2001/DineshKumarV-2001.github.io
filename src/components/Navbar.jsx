@@ -16,8 +16,11 @@ const links = [
   ["Projects", "projects"],
   ["Architecture", "architecture"],
   ["Experience", "experience"],
+  ["Certifications", "certifications"],
   ["Contact", "contact"]
 ];
+
+const resumeUrl = "/documents/Dinesh_Kumar_Data_Engineer_Resume.pdf";
 
 export default function Navbar({ darkMode, setDarkMode }) {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -60,7 +63,12 @@ export default function Navbar({ darkMode, setDarkMode }) {
             <Github size={18} />
           </a>
 
-          <a href="/resume.pdf" className="btn btn-primary nav-resume">
+          <a
+            href={resumeUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="btn btn-primary nav-resume"
+          >
             <Download size={15} />
             Resume
           </a>
