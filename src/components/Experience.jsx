@@ -141,8 +141,8 @@ export default function Experience() {
           <div>
             <p className="eyebrow">EDUCATION</p>
             <h3>Bachelor of Computer Applications (BCA)</h3>
-            <p>S.I.V.E.T College · Computer Science</p>
-            <span>May 2019 – August 2022 · Score: 8.04</span>
+            <p>S.I.V.E.T College · Computer Science · May 2019 – August 2022</p>
+            <span>Score: 8.27 CGPA · Overall Percentage: 79.54%</span>
           </div>
         </div>
 
