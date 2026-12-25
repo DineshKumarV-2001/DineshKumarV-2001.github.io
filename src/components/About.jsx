@@ -43,7 +43,7 @@ export default function About() {
         <div className="section-heading">
           <p className="eyebrow">01 / ABOUT ME</p>
           <h2 className="section-title">
-            Data Engineering{" "}
+            Data Engineering To{" "}
             <span className="gradient-text">Big Data Engineering</span>
           </h2>
           <p className="section-description">
