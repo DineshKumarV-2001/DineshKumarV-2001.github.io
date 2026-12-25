@@ -45,10 +45,10 @@ export default function Hero() {
           </h1>
 
           <h2>
-            Building Scalable Data Pipelines &
+            Building Scalable Data Pipelines 
             <br />
             <span className="gradient-text">
-              Cloud Data Solutions.
+              & Cloud Data Solutions.
             </span>
           </h2>
 
