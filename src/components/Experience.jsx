@@ -17,47 +17,40 @@ const experience = [
     type: "Professional Experience",
     icon: Database,
     current: true,
-    description:
-      "Work with data extraction operations, PostgreSQL datasets, data validation and Linux-based workflows.",
+    description: "Build and support Python-based data ingestion and processing workflows, working with web sources, Pandas transformations and PostgreSQL datasets.",
     responsibilities: [
-      "Configure internal extraction workflows using XML and JSON selectors.",
-      "Query and filter large datasets using PostgreSQL, joins, subqueries and temporary tables.",
-      "Export processed datasets using PostgreSQL COPY commands.",
-      "Monitor extraction logs, investigate failed URLs and coordinate reruns.",
-      "Perform null validation, duplicate identification and field-level quality checks.",
-      "Prepare extraction status and field-level reporting.",
-      "Manage task-specific tool builds and Java runtime configurations."
+      "Built Python data ingestion pipelines using Requests and Playwright to crawl APIs and web sources curated by upstream research teams, extracting 50K–1M+ records monthly.",
+      "Processed, cleaned, deduplicated and classified raw payloads in Pandas, applying dynamic business-rule priority tiering such as company-headcount segmentation before loading into PostgreSQL.",
+      "Executed PostgreSQL COPY exports, joins and temporary-table validations to deliver filtered CSV slices into internal tools for downstream validation and enrichment teams."
     ],
-    technologies: ["PostgreSQL", "SQL", "Linux", "XML", "JSON", "CSV"]
+    technologies: ["Python", "Requests", "Playwright", "Pandas", "PostgreSQL", "SQL"]
   },
   {
     role: "Data Augmentor",
     company: "Zoho",
-    period: "August 2022 – April 2024",
+    period: "Aug 2022 – Apr 2024",
     type: "Professional Experience",
     icon: BriefcaseBusiness,
     current: false,
-    description:
-      "Contributed to data augmentation activities and data-related operational work.",
+    description: "Developed data extraction workflows and prepared structured business-directory datasets for downstream enrichment processes.",
     responsibilities: [
-      "Supported data augmentation and data-focused operational activities.",
-      "Contributed to preparing and improving business information."
+      "Built Python and Pandas extraction workflows to parse business-directory websites and APIs, transforming raw records into structured tables for PostgreSQL ingestion.",
+      "Executed PostgreSQL reconciliation queries, row-count audits and CSV exports to deliver clean, validated datasets to internal enrichment tools within strict SLAs."
     ],
-    technologies: ["Data Augmentation", "Data Operations"]
+    technologies: ["Python", "Pandas", "PostgreSQL", "SQL", "REST APIs"]
   },
   {
-    role: "Data Consultant",
-    company: "Internship",
-    period: "April 2022 – August 2022",
+    role: "Data Consultant Intern",
+    company: "Zoho",
+    period: "Apr 2022 – Aug 2022",
     type: "Internship",
     icon: BriefcaseBusiness,
     current: false,
-    description:
-      "Started professional experience in a data consulting role.",
+    description: "Started professional experience working with business-directory data and data quality workflows.",
     responsibilities: [
-      "Gained initial professional exposure to data-related work and business information."
+      "Extracted, cleaned and validated business-directory data using Python, Pandas and SQL; subsequently converted to a full-time Data Augmentor role."
     ],
-    technologies: ["Data Consulting"]
+    technologies: ["Python", "Pandas", "SQL", "Data Validation"]
   }
 ];
 
@@ -72,8 +65,8 @@ export default function Experience() {
             Professional <span className="gradient-text">Experience</span>
           </h2>
           <p className="section-description">
-            Building on more than four years of experience
-            across data operations, processing and data quality.
+            4+ years of experience in data ingestion, processing, PostgreSQL
+            workflows and data quality across professional roles.
           </p>
         </div>
 
@@ -141,8 +134,8 @@ export default function Experience() {
           <div>
             <p className="eyebrow">EDUCATION</p>
             <h3>Bachelor of Computer Applications (BCA)</h3>
-            <p>S.I.V.E.T College · Computer Science · May 2019 – August 2022</p>
-            <span>Score: 8.27 CGPA · Overall Percentage: 79.54%</span>
+            <p>S.I.V.E.T. College · 2019–2022</p>
+            <span>CGPA: 8.04</span>
           </div>
         </div>
 

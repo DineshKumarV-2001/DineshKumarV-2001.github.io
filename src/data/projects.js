@@ -62,22 +62,22 @@ export const projects = [
   {
     id: 2,
     number: "02",
-    title: "Retail Analytics Data Pipeline",
+    title: "Retail Analytics ELT Pipeline",
     subtitle: "Modern ELT | Data Warehouse Engineering",
     category: "MODERN DATA STACK",
     featured: true,
     color: "#43D9D0",
 
     description:
-      "A modern retail data engineering pipeline designed to ingest relational source data into Snowflake, transform it using dbt, maintain historical customer records and orchestrate workflows with Apache Airflow.",
+      "A modern retail data engineering pipeline that uses a locally hosted PostgreSQL database as its source, ingests relational data into Snowflake with dlt, transforms it using dbt, maintains historical customer records and orchestrates workflows with Apache Airflow.",
 
     businessPurpose:
       "Build a reliable analytical warehouse for retail sales, customer history, product performance and order analytics.",
 
-    source: "PostgreSQL Retail Database",
+    source: "Local PostgreSQL Retail Database",
 
     architecture: [
-      "PostgreSQL + Docker",
+      "Local PostgreSQL",
       "Python + dlt",
       "Snowflake RAW",
       "dbt Staging",
@@ -89,7 +89,6 @@ export const projects = [
     technologies: [
       "PostgreSQL",
       "Python",
-      "Docker",
       "dlt",
       "Snowflake",
       "dbt Core",
@@ -97,7 +96,7 @@ export const projects = [
     ],
 
     features: [
-      "Design a retail source database with customers, products, orders, order items and payments.",
+      "Use a local PostgreSQL retail database containing customers, products, orders, order items and payments as the source system.",
       "Simulate daily source-data changes.",
       "Use dlt incremental loading and merge strategies.",
       "Load source datasets into Snowflake RAW.",

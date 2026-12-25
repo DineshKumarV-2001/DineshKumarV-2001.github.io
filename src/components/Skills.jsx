@@ -22,9 +22,8 @@ export default function Skills() {
             Technologies I <span className="gradient-text">Work With</span>
           </h2>
           <p className="section-description">
-            A collection of technologies across programming,
-            databases, cloud platforms, big data and modern
-            data engineering tools.
+            Technologies used across Python-based extraction, data processing,
+            cloud platforms, warehousing and pipeline orchestration.
           </p>
         </div>
 

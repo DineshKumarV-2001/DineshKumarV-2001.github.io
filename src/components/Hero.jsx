@@ -53,9 +53,7 @@ export default function Hero() {
           </h2>
 
           <p className="hero-description">
-            I work with data, build batch pipelines and transform
-            raw information into structured analytical datasets.
-            My focus is Python, SQL, PySpark and Cloud Data Engineering.
+            Data professional with 4+ years of experience in Python-based ingestion, Pandas transformations and PostgreSQL workflows. I build practical cloud data pipelines with AWS, Snowflake, PySpark, dlt, dbt and Apache Airflow.
           </p>
 
           <div className="hero-tags">
@@ -174,8 +172,8 @@ export default function Hero() {
           <span>Years of Data Experience</span>
         </div>
         <div>
-          <strong>01</strong>
-          <span>Completed Cloud Project</span>
+          <strong>02</strong>
+          <span>Completed Data Projects</span>
         </div>
         <div>
           <strong>02</strong>

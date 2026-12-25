@@ -69,17 +69,17 @@ const pipelines = {
   },
 
   retail: {
-    title: "Retail Analytics Data Pipeline",
+    title: "Retail Analytics ELT Pipeline",
     description:
-      "A modern ELT architecture connecting relational source data, cloud warehousing, transformation and orchestration.",
+      "A modern ELT architecture that moves data from a local PostgreSQL source into Snowflake for transformation and analytics.",
 
     color: "#43D9D0",
 
     stages: [
       {
         name: "Source",
-        service: "PostgreSQL + Docker",
-        detail: "Customers, products, orders, order items and payments",
+        service: "Local PostgreSQL",
+        detail: "Local source database: customers, products, orders, order items and payments",
         icon: Database
       },
       {

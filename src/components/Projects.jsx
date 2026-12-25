@@ -29,8 +29,8 @@ export default function Projects() {
 
           <p className="section-description">
             Practical data engineering projects demonstrating
-            batch ingestion, cloud data lakehouse architecture,
-            data transformation and modern ELT workflows.
+            batch ingestion, AWS lakehouse architecture, incremental ELT,
+            dimensional modeling and workflow orchestration.
           </p>
         </div>
 

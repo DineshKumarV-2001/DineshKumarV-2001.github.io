@@ -25,7 +25,7 @@ https://github.com/DineshKumarV-2001/aws-batch-lakehouse
 
 ### 2. Retail Analytics Data Pipeline
 
-PostgreSQL, Python, dlt, Snowflake, dbt and Apache Airflow.
+Local PostgreSQL, Python, dlt, Snowflake, dbt and Apache Airflow.
 
 ## Contact
 

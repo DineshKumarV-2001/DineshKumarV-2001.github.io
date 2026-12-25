@@ -47,8 +47,7 @@ export default function About() {
             <span className="gradient-text">Data Engineering</span>
           </h2>
           <p className="section-description">
-            A data professional combining real-world data operations
-            experience with practical cloud data engineering projects.
+            Data Engineer with 4+ years of experience in Python-based ingestion, data processing and PostgreSQL workflows, complemented by hands-on AWS and Snowflake data engineering projects.
           </p>
         </div>
 
@@ -66,28 +65,19 @@ export default function About() {
             <h3>My Journey</h3>
 
             <p>
-              I am Dinesh Kumar, a data professional with 4+ years
-              of experience across data operations, data processing,
-              data quality, validation and research.
+              I am Dinesh Kumar, a Data Engineer with 4+ years of experience across Python-based data ingestion, Pandas transformations, PostgreSQL workflows and data quality.
             </p>
 
             <p>
-              My professional experience has involved configuring
-              data extraction workflows, working with PostgreSQL,
-              writing SQL queries, monitoring logs and preparing
-              structured datasets for downstream teams.
+              My professional experience includes building extraction workflows with Requests and Playwright, processing and classifying raw payloads with Pandas, and using PostgreSQL to validate and deliver structured datasets to downstream teams.
             </p>
 
             <p>
-              I have extended this foundation into cloud data
-              engineering by building a batch data lakehouse on AWS
-              using Python, Amazon S3, AWS Glue, PySpark and Athena.
+              I have extended this foundation through two end-to-end projects: an AWS batch data lakehouse using S3, Glue, PySpark and Athena, and a retail ELT pipeline using local PostgreSQL, dlt, Snowflake, dbt and Airflow.
             </p>
 
             <p>
-              My focus is on designing reliable data pipelines,
-              transforming raw data and building analytical
-              data solutions.
+              My focus is on reliable ingestion, incremental loading, scalable transformations, dimensional modeling and workflow orchestration.
             </p>
 
             <div className="about-education">
