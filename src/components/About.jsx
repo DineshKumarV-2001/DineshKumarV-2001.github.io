@@ -43,8 +43,8 @@ export default function About() {
         <div className="section-heading">
           <p className="eyebrow">01 / ABOUT ME</p>
           <h2 className="section-title">
-            From Data Operations to{" "}
-            <span className="gradient-text">Data Engineering</span>
+            Data Engineering{" "}
+            <span className="gradient-text">Big Data Engineering</span>
           </h2>
           <p className="section-description">
             Data Engineer with 4+ years of experience in Python-based ingestion, data processing and PostgreSQL workflows, complemented by hands-on AWS and Snowflake data engineering projects.

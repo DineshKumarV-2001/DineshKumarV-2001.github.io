@@ -45,7 +45,7 @@ export default function Hero() {
           </h1>
 
           <h2>
-            Data Engineer building
+            Building Scalable Data Pipelines &
             <br />
             <span className="gradient-text">
               Cloud Data Solutions.
@@ -53,7 +53,7 @@ export default function Hero() {
           </h2>
 
           <p className="hero-description">
-            Data professional with 4+ years of experience in Python-based ingestion, Pandas transformations and PostgreSQL workflows. I build practical cloud data pipelines with AWS, Snowflake, PySpark, dlt, dbt and Apache Airflow.
+            Data Engineer with 4+ years of experience in Python-based ingestion, Pandas transformations and PostgreSQL workflows. I build practical cloud data pipelines with AWS, Snowflake, PySpark, dlt, dbt and Apache Airflow.
           </p>
 
           <div className="hero-tags">
