@@ -85,7 +85,7 @@ const pipelines = {
       {
         name: "Ingestion",
         service: "Python + dlt",
-        detail: "Incremental loading and merge strategies",
+        detail: "updated_at watermark, batch loading and merge upserts",
         icon: Code2
       },
       {
@@ -115,7 +115,7 @@ const pipelines = {
       {
         name: "Orchestration",
         service: "Apache Airflow",
-        detail: "Pipeline scheduling and dependencies",
+        detail: "DAG dependencies, retries and batch orchestration",
         icon: Workflow
       }
     ]

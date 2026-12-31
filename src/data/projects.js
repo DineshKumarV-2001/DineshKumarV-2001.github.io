@@ -69,7 +69,7 @@ export const projects = [
     color: "#43D9D0",
 
     description:
-      "A modern retail data engineering pipeline that uses a locally hosted PostgreSQL database as its source, ingests relational data into Snowflake with dlt, transforms it using dbt, maintains historical customer records and orchestrates workflows with Apache Airflow.",
+      "An incremental retail ELT pipeline that loads PostgreSQL source data into Snowflake using dlt and PyArrow, transforms it through layered dbt models, tracks historical changes with snapshots and orchestrates batch tasks using Apache Airflow.",
 
     businessPurpose:
       "Build a reliable analytical warehouse for retail sales, customer history, product performance and order analytics.",
@@ -78,7 +78,7 @@ export const projects = [
 
     architecture: [
       "Local PostgreSQL",
-      "Python + dlt",
+      "Python + dlt + PyArrow",
       "Snowflake RAW",
       "dbt Staging",
       "SCD Type 2 Snapshots",
@@ -88,8 +88,10 @@ export const projects = [
 
     technologies: [
       "PostgreSQL",
+      "Docker",
       "Python",
       "dlt",
+      "PyArrow",
       "Snowflake",
       "dbt Core",
       "Apache Airflow"
@@ -98,13 +100,13 @@ export const projects = [
     features: [
       "Use a local PostgreSQL retail database containing customers, products, orders, order items and payments as the source system.",
       "Simulate daily source-data changes.",
-      "Use dlt incremental loading and merge strategies.",
+      "Use dlt incremental loading with updated_at watermark state and merge upserts.",
       "Load source datasets into Snowflake RAW.",
       "Build dbt staging models and transformation workflows.",
       "Track historical customer changes using SCD Type 2 snapshots.",
       "Design dim_customer, dim_product, dim_date and fact_orders models.",
-      "Orchestrate ingestion and transformation workflows using Apache Airflow.",
-      "Include dbt tests and data quality checks."
+      "Orchestrate ingestion, staging, snapshots, marts and tests using an Apache Airflow DAG with retries and task dependencies.",
+      "Enforce data quality with automated dbt tests, including unique, not_null and relationships checks."
     ],
 
     outcomes: [

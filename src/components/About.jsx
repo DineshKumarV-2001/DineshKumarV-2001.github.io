@@ -20,7 +20,7 @@ const highlights = [
     icon: ShieldCheck,
     title: "Data Quality",
     description:
-      "Hands-on experience with null validation, duplicate identification, field-level checks and extraction monitoring."
+      "Experience checking missing attributes, duplicate records and field-level consistency, and preparing validation reports."
   },
   {
     icon: Workflow,
@@ -43,11 +43,11 @@ export default function About() {
         <div className="section-heading">
           <p className="eyebrow">01 / ABOUT ME</p>
           <h2 className="section-title">
-            Data Engineering To{" "}
-            <span className="gradient-text">Big Data Engineering</span>
+            Data Processing &{" "}
+            <span className="gradient-text">Data Engineering</span>
           </h2>
           <p className="section-description">
-            Data Engineer with 4+ years of experience in Python-based ingestion, data processing and PostgreSQL workflows, complemented by hands-on AWS and Snowflake data engineering projects.
+            Data Engineer with 4.5+ years of experience in business data processing, Python (Pandas), SQL transformations, data cleansing and quality validation, complemented by hands-on cloud data engineering projects.
           </p>
         </div>
 
@@ -65,19 +65,19 @@ export default function About() {
             <h3>My Journey</h3>
 
             <p>
-              I am Dinesh Kumar, a Data Engineer with 4+ years of experience across Python-based data ingestion, Pandas transformations, PostgreSQL workflows and data quality.
+              I am Dinesh Kumar, a Data Engineer with 4.5+ years of experience processing structured business datasets, applying business rules, performing database operations and preparing reliable data for downstream applications.
             </p>
 
             <p>
-              My professional experience includes building extraction workflows with Requests and Playwright, processing and classifying raw payloads with Pandas, and using PostgreSQL to validate and deliver structured datasets to downstream teams.
+              My professional experience centres on Python (Pandas) data processing, SQL transformations, data cleansing, deduplication, business-rule classification and PostgreSQL-based data preparation.
             </p>
 
             <p>
-              I have extended this foundation through two end-to-end projects: an AWS batch data lakehouse using S3, Glue, PySpark and Athena, and a retail ELT pipeline using local PostgreSQL, dlt, Snowflake, dbt and Airflow.
+              I have extended this foundation through two data engineering projects: an AWS batch data lakehouse using S3, Glue, PySpark and Athena, and a retail ELT pipeline using PostgreSQL, dlt, Snowflake, dbt and Apache Airflow.
             </p>
 
             <p>
-              My focus is on reliable ingestion, incremental loading, scalable transformations, dimensional modeling and workflow orchestration.
+              My focus is on reliable data pipelines, incremental ELT, scalable transformations, dimensional data modeling and workflow orchestration.
             </p>
 
             <div className="about-education">

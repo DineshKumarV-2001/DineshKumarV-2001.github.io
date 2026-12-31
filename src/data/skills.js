@@ -1,17 +1,16 @@
 import {
-  Code2, Database, Cloud, Server, Workflow, Terminal, GitBranch,
-  ShieldCheck, Layers, Zap, Table2, HardDrive, BarChart3, Globe,
-  FileCode2, SearchCode
+  Code2, Database, Cloud, Workflow, Terminal, GitBranch,
+  ShieldCheck, Layers, Zap, Table2, HardDrive, BarChart3
 } from "lucide-react";
 
 export const skillCategories = [
   "All",
   "Programming & Querying",
-  "Data Extraction",
-  "Data Engineering",
-  "Cloud & Data Platforms",
+  "Data Engineering & ELT",
   "Databases & Warehousing",
-  "Big Data & Tools"
+  "Big Data & Orchestration",
+  "Cloud Platforms",
+  "DevOps & Tools"
 ];
 
 export const skills = [
@@ -20,36 +19,24 @@ export const skills = [
   { name: "PySpark", category: "Programming & Querying", icon: Zap, color: "#F59E0B" },
   { name: "Pandas", category: "Programming & Querying", icon: Table2, color: "#A78BFA" },
 
-  { name: "Requests", category: "Data Extraction", icon: Globe, color: "#43D9D0" },
-  { name: "Playwright", category: "Data Extraction", icon: SearchCode, color: "#45BA75" },
-  { name: "REST APIs", category: "Data Extraction", icon: Code2, color: "#38BDF8" },
-  { name: "Web Scraping", category: "Data Extraction", icon: FileCode2, color: "#A78BFA" },
-
-  { name: "Apache Spark", category: "Data Engineering", icon: Zap, color: "#F59E0B" },
-  { name: "Apache Airflow", category: "Data Engineering", icon: Workflow, color: "#43D9D0" },
-  { name: "dbt", category: "Data Engineering", icon: Layers, color: "#F59E0B" },
-  { name: "dlt", category: "Data Engineering", icon: Database, color: "#43D9D0" },
-  { name: "ETL / ELT", category: "Data Engineering", icon: Workflow, color: "#43D9D0" },
-  { name: "Medallion Architecture", category: "Data Engineering", icon: Layers, color: "#43D9D0" },
-
-  { name: "Amazon S3", category: "Cloud & Data Platforms", icon: Cloud, color: "#F59E0B" },
-  { name: "AWS Glue", category: "Cloud & Data Platforms", icon: Workflow, color: "#F59E0B" },
-  { name: "Glue Data Catalog", category: "Cloud & Data Platforms", icon: Database, color: "#F59E0B" },
-  { name: "Amazon Athena", category: "Cloud & Data Platforms", icon: BarChart3, color: "#F59E0B" },
-  { name: "Amazon EC2", category: "Cloud & Data Platforms", icon: Server, color: "#F59E0B" },
-  { name: "AWS IAM", category: "Cloud & Data Platforms", icon: ShieldCheck, color: "#F59E0B" },
-  { name: "Snowflake", category: "Cloud & Data Platforms", icon: HardDrive, color: "#38BDF8" },
+  { name: "dbt", category: "Data Engineering & ELT", icon: Layers, color: "#F59E0B" },
+  { name: "dlt", category: "Data Engineering & ELT", icon: Database, color: "#43D9D0" },
+  { name: "Medallion Architecture", category: "Data Engineering & ELT", icon: Layers, color: "#43D9D0" },
 
   { name: "PostgreSQL", category: "Databases & Warehousing", icon: Database, color: "#60A5FA" },
-  { name: "MySQL", category: "Databases & Warehousing", icon: Database, color: "#F59E0B" },
-  { name: "Star Schema", category: "Databases & Warehousing", icon: Table2, color: "#43D9D0" },
-  { name: "SCD Type 2", category: "Databases & Warehousing", icon: GitBranch, color: "#43D9D0" },
-  { name: "Parquet", category: "Databases & Warehousing", icon: HardDrive, color: "#A78BFA" },
+  { name: "Snowflake", category: "Databases & Warehousing", icon: HardDrive, color: "#38BDF8" },
+  { name: "Data Modeling", category: "Databases & Warehousing", icon: Table2, color: "#43D9D0" },
+  { name: "SCD Type 1 & 2", category: "Databases & Warehousing", icon: GitBranch, color: "#43D9D0" },
 
-  { name: "Hadoop", category: "Big Data & Tools", icon: Server, color: "#FBBF24" },
-  { name: "HDFS", category: "Big Data & Tools", icon: HardDrive, color: "#FBBF24" },
-  { name: "YARN", category: "Big Data & Tools", icon: Workflow, color: "#FBBF24" },
-  { name: "Linux", category: "Big Data & Tools", icon: Terminal, color: "#AABBD0" },
-  { name: "Git", category: "Big Data & Tools", icon: GitBranch, color: "#F05032" },
-  { name: "GitHub", category: "Big Data & Tools", icon: Code2, color: "#AABBD0" }
+  { name: "Apache Spark", category: "Big Data & Orchestration", icon: Zap, color: "#F59E0B" },
+  { name: "Apache Airflow", category: "Big Data & Orchestration", icon: Workflow, color: "#43D9D0" },
+
+  { name: "Amazon S3", category: "Cloud Platforms", icon: Cloud, color: "#F59E0B" },
+  { name: "AWS Glue", category: "Cloud Platforms", icon: Workflow, color: "#F59E0B" },
+  { name: "Amazon Athena", category: "Cloud Platforms", icon: BarChart3, color: "#F59E0B" },
+  { name: "AWS IAM", category: "Cloud Platforms", icon: ShieldCheck, color: "#F59E0B" },
+
+  { name: "Linux", category: "DevOps & Tools", icon: Terminal, color: "#AABBD0" },
+  { name: "Git", category: "DevOps & Tools", icon: GitBranch, color: "#F05032" },
+  { name: "GitHub", category: "DevOps & Tools", icon: Code2, color: "#AABBD0" }
 ];

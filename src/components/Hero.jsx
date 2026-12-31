@@ -35,7 +35,7 @@ export default function Hero() {
         >
           <div className="availability">
             <span className="status-dot"></span>
-            DATA ENGINEERING PORTFOLIO
+            DATA ENGINEER · IMMEDIATE JOINER
           </div>
 
           <p className="hero-greeting">Hello, I'm</p>
@@ -45,15 +45,15 @@ export default function Hero() {
           </h1>
 
           <h2>
-            Building Scalable Data Pipelines 
+            Data Engineer building
             <br />
             <span className="gradient-text">
-              & Cloud Data Solutions.
+              Cloud Data Solutions.
             </span>
           </h2>
 
           <p className="hero-description">
-            Data Engineer with 4+ years of experience in Python-based ingestion, Pandas transformations and PostgreSQL workflows. I build practical cloud data pipelines with AWS, Snowflake, PySpark, dlt, dbt and Apache Airflow.
+            Data Engineer with 4.5+ years of experience in business data processing, Python (Pandas), SQL transformations and PostgreSQL workflows. I build cloud data engineering projects with AWS, Snowflake, PySpark, dlt, dbt and Apache Airflow.
           </p>
 
           <div className="hero-tags">
@@ -168,8 +168,8 @@ export default function Hero() {
 
       <div className="hero-stats container">
         <div>
-          <strong>4+</strong>
-          <span>Years of Data Experience</span>
+          <strong>4.5+</strong>
+          <span>Years of Professional Experience</span>
         </div>
         <div>
           <strong>02</strong>
